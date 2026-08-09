@@ -1,7 +1,7 @@
 async function loadStats() {
     try {
         const response = await fetch(
-            "http://https://campuscare-backend-mmf6.onrender.com/api/stats"
+            "https://campuscare-backend-mmf6.onrender.com/api/stats"
         );
 
         const data = await response.json();
@@ -33,7 +33,7 @@ async function loadLatestComplaint() {
     try {
 
         const response = await fetch(
-            "http://https://campuscare-backend-mmf6.onrender.com/api/complaints/latest"
+            "https://campuscare-backend-mmf6.onrender.com/api/complaints/latest"
         );
 
         const data = await response.json();

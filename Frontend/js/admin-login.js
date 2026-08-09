@@ -19,7 +19,7 @@ loginForm.addEventListener("submit", async (e) => {
     try {
 
         const response = await fetch(
-            "http://https://campuscare-backend-mmf6.onrender.com/api/admin/login",
+            "https://campuscare-backend-mmf6.onrender.com/api/admin/login",
             {
                 method: "POST",
 
