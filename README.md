@@ -58,5 +58,25 @@ CampusCare/
 │   ├── report.html
 │   ├── track.html
 │   └── admin.html
+
+## 📸 Screenshots
+
+### Home Page
+![CampusCare Home](screenshots/home.png)
+
+### Report Complaint
+![Report Complaint](screenshots/report.png)
+
+### Track Complaint
+![Track Complaint](screenshots/track.png)
+
+### Admin Login
+![Admin Login](screenshots/admin_login.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/complaint_dashboard.png)
+
+### Complaint Status
+![Complaint Status](screenshots/complaint_status_update.png)
 │
 └── README.md
