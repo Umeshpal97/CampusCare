@@ -4,9 +4,7 @@ CampusCare is a web-based campus complaint reporting and tracking platform that 
 
 ## 🚀 Live Demo
 
-**Frontend:** https://campus-care-black.vercel.app
-
-**Backend:** https://campuscare-backend-mmf6.onrender.com
+**[Visit CampusCare Website]** https://campus-care-black.vercel.app
 
 ## ✨ Features
 
