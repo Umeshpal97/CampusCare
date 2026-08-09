@@ -59,6 +59,8 @@ CampusCare/
 │   ├── track.html
 │   └── admin.html
 
+```
+
 ## 📸 Screenshots
 
 ### Home Page
