@@ -21,7 +21,7 @@ form.addEventListener("submit", async (e) => {
 
     try {
         const response = await fetch(
-            "http://localhost:5001/api/complaints",
+            "http://https://campuscare-backend-mmf6.onrender.com/api/complaints",
             {
                 method: "POST",
                 headers: {

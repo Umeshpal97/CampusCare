@@ -22,7 +22,7 @@ async function loadComplaints() {
     try {
 
         const response = await fetch(
-            "http://localhost:5001/api/complaints",
+            "http://https://campuscare-backend-mmf6.onrender.com/api/complaints",
             {
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -215,7 +215,7 @@ async function updateStatus(
     try {
 
         const response = await fetch(
-            `http://localhost:5001/api/complaints/${complaintId}/status`,
+            `http://https://campuscare-backend-mmf6.onrender.com/api/complaints/${complaintId}/status`,
             {
                 method: "PUT",
 

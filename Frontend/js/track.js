@@ -13,7 +13,7 @@ form.addEventListener("submit", async (e) => {
     try {
 
         const response = await fetch(
-            `http://localhost:5001/api/complaints/${complaintId}`
+            `http://https://campuscare-backend-mmf6.onrender.com/api/complaints/${complaintId}`
         );
 
         const data = await response.json();
