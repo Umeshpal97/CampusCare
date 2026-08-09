@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | CampusCare</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script>
+        const token = sessionStorage.getItem("adminToken");
+
+        if (!token) {
+            window.location.href = "admin-login.html";
+        }
+        </script>
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        Campus<span>Care</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="report.html">Report Problem</a>
+        <a href="track.html">Track Complaint</a>
+        <a href="#" onclick="logoutAdmin(); returnfalse;" class="logout-btn">Logout</a>
+    </nav>
+
+</header>
+
+
+<main class="admin-container">
+
+    <div class="admin-heading">
+
+        <div>
+            <span>ADMIN PANEL</span>
+            <h1>Complaint Dashboard</h1>
+            <p>Monitor and manage campus issues.</p>
+        </div>
+
+        <button class="refresh-btn" onclick="loadComplaints()">
+            ↻ Refresh
+        </button>
+
+    </div>
+
+
+    <!-- Statistics -->
+
+    <section class="admin-stats">
+
+        <div class="admin-stat-card">
+            <div class="stat-icon">📋</div>
+            <div>
+                <p>Total Complaints</p>
+                <h2 id="total">0</h2>
+            </div>
+        </div>
+
+
+        <div class="admin-stat-card">
+            <div class="stat-icon">🟡</div>
+            <div>
+                <p>Pending</p>
+                <h2 id="pending">0</h2>
+            </div>
+        </div>
+
+
+        <div class="admin-stat-card">
+            <div class="stat-icon">🔵</div>
+            <div>
+                <p>In Progress</p>
+                <h2 id="progress">0</h2>
+            </div>
+        </div>
+
+
+        <div class="admin-stat-card">
+            <div class="stat-icon">🟢</div>
+            <div>
+                <p>Resolved</p>
+                <h2 id="resolved">0</h2>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Complaints -->
+
+    <section class="admin-table-section">
+
+        <div class="table-header">
+
+            <div>
+                <h2>All Complaints</h2>
+                <p>Review and update complaint status.</p>
+            </div>
+
+        </div>
+
+        <div id="complaintsContainer">
+            Loading complaints...
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="js/admin.js"></script>
+
+<script>
+    function logoutAdmin() {
+        sessionStorage.removeItem("adminToken");
+        window.location.href = "admin-login.html";
+    }
+</script>
+
+</body>
+</html>

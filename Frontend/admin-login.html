@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login | CampusCare</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script>
+        if (sessionStorage.getItem("adminToken")) {
+            window.location.replace("admin.html");
+        }
+        </script>
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        Campus<span>Care</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="report.html">Report Problem</a>
+        <a href="track.html">Track Complaint</a>
+    </nav>
+
+</header>
+
+
+<main class="login-page">
+
+    <div class="login-card">
+
+        <div class="login-icon">
+            🔐
+        </div>
+
+        <span>ADMIN ACCESS</span>
+
+        <h1>Welcome Back</h1>
+
+        <p>
+            Login to manage campus complaints.
+        </p>
+
+
+        <form id="loginForm">
+
+            <label>Email</label>
+
+            <input
+                type="email"
+                id="adminEmail"
+                placeholder="Enter admin email"
+                required
+            >
+
+
+            <label>Password</label>
+
+            <input
+                type="password"
+                id="adminPassword"
+                placeholder="Enter password"
+                required
+            >
+
+
+            <button type="submit">
+                Login to Dashboard
+            </button>
+
+        </form>
+
+
+        <div id="loginResult"></div>
+
+    </div>
+
+</main>
+
+
+<script src="js/admin-login.js"></script>
+
+</body>
+</html>
