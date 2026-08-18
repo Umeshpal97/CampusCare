@@ -289,7 +289,7 @@ app.get("/api/stats", async (req, res) => {
 
 // Start server
 
-const PORT = process.env.PORT || 5001;
+const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, "0.0.0.0", () => {
     console.log(`Server running on port ${PORT}`);
@@ -297,13 +297,10 @@ app.listen(PORT, "0.0.0.0", () => {
 
 // Connect MongoDB
 
-mongoose.connect(process.env.MONGO_URI, {
-    serverSelectionTimeoutMS: 10000
-})
+mongoose.connect(process.env.MONGO_URI)
 .then(() => {
     console.log("MongoDB Connected");
 })
 .catch((error) => {
-    console.log("MongoDB Connection Error");
-    console.log(error.message);
+    console.log("MongoDB Connection Error:", error.message);
 });
